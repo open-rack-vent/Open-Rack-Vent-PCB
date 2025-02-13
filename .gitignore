@@ -1,0 +1,4 @@
+*.lck
+*-bak
+#auto_saved_files#
+open_rack_vent-backups/
