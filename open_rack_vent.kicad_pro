@@ -59,7 +59,9 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        "unconnected_items|173889000|70282000|7eb00747-ddde-4c8a-888e-aac71a50fbef|0562ad6d-6cf9-4aa1-bbe5-724e1c842cb6"
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2

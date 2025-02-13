@@ -1,4 +1,5 @@
 *.lck
-*-bak
+./*-bak
+open_rack_vent.kicad_sch-bak
 #auto_saved_files#
 open_rack_vent-backups/
