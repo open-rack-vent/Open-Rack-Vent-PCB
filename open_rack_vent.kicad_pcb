@@ -821,6 +821,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f3a6925-1282-4942-95f9-b49aa64e076a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad6fdc6f-a753-4018-9aa2-44a05d4c05ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/abdfafc1-acd6-4d52-bc2a-3e5bd8447157")
 		(sheetname "Root")
@@ -1028,6 +1054,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "277-1590-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "186477b1-a0af-43e8-9450-20d759c9d46d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "1935297"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96df6f3a-f08d-42eb-ad62-d95e9ea1f076")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3403,6 +3455,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33e16fcd-4c1a-433e-96cf-01d6c8c400e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ea11881-a655-4054-a34e-0522fb2b3452")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9f91b6b1-76a0-4617-baff-000e3d363c7c")
 		(sheetname "Root")
@@ -3632,6 +3710,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3b77227e-e470-4be5-9c5c-ff390896b2fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed706b40-6f80-4215-a40e-9879796d81c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ff2ef22-b93a-40fc-9318-ed35d8225757")
 			(effects
 				(font
 					(size 1 1)
@@ -4771,6 +4875,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68ce13bc-56b2-4425-b28d-1c87f9656a38")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dda23e04-a916-4eac-bce2-8b311c05a3f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/fc0c3511-f8c4-48f9-91ee-1590a35958ae")
 		(sheetname "Root")
@@ -5302,6 +5432,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "31-AZ1117CD-5.0TRG1CT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5572586-6fae-4d02-a692-93627e6586f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "AZ1117CD-5.0TRG1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b612e515-a22f-4e68-9329-5f79ce82491e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5984,6 +6140,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e86a77c-5b81-4a58-99a2-1efa568eafdc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf65a6cd-5653-449b-be5c-b9b8c5bad66f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a3653169-46d4-4a82-bdef-2de389c6d9b3")
 		(sheetname "Root")
@@ -6213,6 +6395,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d463e838-610f-466a-8ede-823bced54512")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3dca6ec-f108-4e95-b7ab-f148a9be3e9a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00d6129d-90a3-431c-9738-590cd8563371")
 			(effects
 				(font
 					(size 1 1)
@@ -6456,6 +6664,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dca3f48-af7a-41fc-9724-f5ee2990bd43")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a4a7336-050f-4576-8e3d-9b0eec43d6ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/fd6cb688-da3c-4a16-9de4-12b1196ce9fa")
 		(sheetname "Root")
@@ -6685,6 +6919,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e62b5238-18d2-4337-8a38-d78322603dfe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "631a8eb5-52cb-47c1-9530-3cb4953e4e44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc256b0d-b700-4cb9-9d54-5c7915e34973")
 			(effects
 				(font
 					(size 1 1)
@@ -7265,6 +7525,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "68102acf-25a4-4bbf-8c59-6ff704c952d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "399-C0805C101J5GACTUCT-ND"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11dd10b6-4e74-4684-8e1e-077aacc41e33")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "C0805C101J5GACTU"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ad61ae1-893f-4c94-b8bf-7cbf2dec5624")
 			(effects
 				(font
 					(size 1 1)
@@ -9350,6 +9636,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "P20892CT-ND"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83eb69e0-1e63-4309-9361-014df4f08c3d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "ERJ-PB6B4223V"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94755383-3ba3-45cd-b589-5eb8ac7379f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1e80fb81-75bf-44c7-8321-0052d6f7c166")
 		(sheetname "Root")
@@ -10167,6 +10479,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25d85632-7d4c-4ce9-af50-be83a0bb6457")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c94ef7f2-3e6b-4afb-a01f-f280594e4f36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/7e258aa0-723c-4ca7-b2b1-71db2b717a7f")
 		(sheetname "Root")
@@ -10730,6 +11068,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4b9d4c42-2407-43d7-bd99-fb862bb16260")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7b7fdb7-bdd2-40dc-86e8-909d114e6f26")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65dbb5fc-1103-4d15-afe4-70fa7b79de29")
 			(effects
 				(font
 					(size 1 1)
@@ -12271,6 +12635,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ff16cd0-e4cf-42e9-9381-8f6f19212961")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e819c76-7218-4b31-b49a-f02e0dd9498a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9c1bcacb-e227-4652-9a2a-5700f592ec04")
 		(sheetname "Root")
@@ -12507,6 +12897,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "P20892CT-ND"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d429296-ee17-40e2-b06b-5fffac2bd83c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "ERJ-PB6B4223V"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a4a6224-c9ef-4007-9a64-d30081e43bbc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/b45d6826-7df8-40cb-bd8a-49d3cfcd1e8e")
 		(sheetname "Root")
@@ -12736,6 +13152,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b8adad3c-178b-42ba-9a61-19d83bb1216d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fac3f434-7472-4a80-a6c0-23fee9918f7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e46fe81-964b-4efe-aebf-5bc89e32bedf")
 			(effects
 				(font
 					(size 1 1)
@@ -15148,7 +15590,7 @@
 		(path "/366e7392-6993-4d88-a48e-e0f4a0704e52")
 		(sheetname "Root")
 		(sheetfile "open_rack_vent.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(fp_line
 			(start -1.33 6.41)
 			(end 1.33 6.41)
@@ -15419,6 +15861,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "399-C1210C226K3PACTUCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d64e607-dba6-4559-a1b8-5a48aeeeaf19")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "C1210C226K3PACTU"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6af2fc52-3576-4f69-bbee-b8612e306e49")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/72c8c5df-4de3-4f2b-903b-bda29e0ec244")
 		(sheetname "Root")
@@ -15648,6 +16116,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "86e16c15-7814-47ab-abf8-8cfb2454aad0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ad5ce45-67ad-47ca-819f-7a2941606fb1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "811903fc-2c9c-4586-9825-49ff08b5391c")
 			(effects
 				(font
 					(size 1 1)
@@ -16225,6 +16719,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0ba28aa-d2be-4613-a9d4-baa31aaf6e0b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d83cb888-8b51-4805-aabb-0e5db40fa39f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/719e1f66-42d5-463d-bd81-f4e5bea5582d")
 		(sheetname "Root")
@@ -16788,6 +17308,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0596340a-3a11-4f6d-a665-5fb33815fcb7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e892eb15-65db-4f47-8d5b-9198eaa407a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c534e0d8-3e86-4cd1-8640-5af3a17db9f6")
 			(effects
 				(font
 					(size 1 1)
@@ -17690,6 +18236,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90a656ef-10ed-4967-a69d-860f4631f3b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5af17bc2-023a-4482-b948-0fb0afff4f2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/30836fde-f44f-4e69-8125-bf2a16b05510")
 		(sheetname "Root")
@@ -17919,6 +18491,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3366c184-ec36-497c-a089-d080006275bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9a49f9b-6f34-4d78-aebe-9a1472b98d1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0ff6224-9a80-4617-ba03-0e7f9f720147")
 			(effects
 				(font
 					(size 1 1)
@@ -18821,6 +19419,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d404730-797e-4ba8-a007-3eb593b2da4f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae88459b-f8f1-43e6-93dc-f2130ec77e66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/2184ca67-036e-4ab4-bd20-3cd7e1328d5b")
 		(sheetname "Root")
@@ -19031,7 +19655,7 @@
 				)
 			)
 		)
-		(property "Manufacturer PN" "1725672"
+		(property "Manufacturer PN" "1725724"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21005,6 +21629,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1381b6c-52f9-463c-80a5-4682e8d28faa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04b38596-1312-4c79-baba-ac11678a72e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/677c484a-f2b4-4ea6-9e18-08e0a6bd5a5e")
 		(sheetname "Root")
@@ -22172,6 +22822,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "399-C1210C106M3RACTUCT-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4b7ffee-9f6f-4782-8ffe-6fa442f818bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "C1210C106M3RACTU"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc8e11d7-bc82-42ab-953b-6c76077c1f7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/869d63c7-b80a-4c37-9df5-554138ff6097")
 		(sheetname "Root")
@@ -23077,6 +23753,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d97c090-4ec5-4ff4-8785-6d8e43978cea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec3c6b67-4c42-49fd-99bd-88a6504c4ab2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/5f5f284a-5f92-4737-a21a-3ca98068d4f7")
 		(sheetname "Root")
@@ -23313,6 +24015,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "399-C0805C101J5GACTUCT-ND"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "184789df-3fb7-437c-8422-d7c56cdfed85")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "C0805C101J5GACTU"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38dd6d37-901e-42e5-a253-549c71e5d6d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/bee16228-e925-47e4-ae1e-2df86dd195b7")
 		(sheetname "Root")
@@ -23520,6 +24248,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "277-1589-ND"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc6f57cf-8551-4cd5-890e-a0970bbab633")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "1935284"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2467a55-539e-4dc2-ae9b-02af0aa34801")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -26643,6 +27397,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "P20892CT-ND"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa8e1916-c9f9-42ac-aa22-c5d202ec3140")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "ERJ-PB6B4223V"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98b1b5a9-8252-47b7-92f0-282a99265ce3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/c15355de-abd4-46c3-85e2-7f45eb716acf")
 		(sheetname "Root")
@@ -26879,6 +27659,32 @@
 				)
 			)
 		)
+		(property "Digikey PN" "13-RC0805FR-7W10KLCT-ND"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03bd1310-0c8a-43b6-b6ea-cbd41f3b5f25")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "RC0805FR-7W10KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cd62170-75c3-4c78-ae70-38db69e3cc1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9c918c05-128b-4c33-80ca-7d72d1391855")
 		(sheetname "Root")
@@ -27108,6 +27914,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "79c458ce-1489-46cc-98e6-94ff4f9f1e80")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Digikey PN" "399-C0805C101J5GACTUCT-ND"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f69bfbf6-065a-4af2-a7ba-9a040af85daa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer PN" "C0805C101J5GACTU"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d913339f-22b0-46cc-a9f6-7e7153499f11")
 			(effects
 				(font
 					(size 1 1)
